@@ -1,0 +1,6 @@
+{
+  "name": "Clearline",
+  "description": "Personal monthly budget and recurring subscription tracker with category spending breakdowns, renewal calendar strip, and savings goal progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
